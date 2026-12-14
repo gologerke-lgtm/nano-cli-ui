@@ -1,0 +1,11 @@
+{
+  "name": "nano-cli-ui",
+  "version": "1.0.0",
+  "description": "Zero-dependency ANSI terminal tables, progress bars, spinners, and status badges for Node.js CLIs",
+  "main": "src/ui.js",
+  "bin": { "nano-ui": "bin/cli.js" },
+  "scripts": { "test": "node --test tests/*.test.js" },
+  "keywords": ["cli", "terminal", "ansi", "table", "spinner", "progress-bar", "zero-dependency"],
+  "license": "MIT",
+  "engines": { "node": ">=20.0.0" }
+}
